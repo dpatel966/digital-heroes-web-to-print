@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" fill="none">
+  <rect width="600" height="400" fill="#0C0A09"/>
+  <path d="M135 60 H465 L520 155 L465 340 H135 L80 155 Z" fill="#1C1917" stroke="#F97316" stroke-width="6"/>
+  <path d="M150 76 H450 L495 154 L450 322 H150 L105 154 Z" fill="#FAFAFA"/>
+  <rect x="148" y="88" width="304" height="44" fill="#18181B"/>
+  <text x="300" y="116" text-anchor="middle" fill="#F97316" font-family="sans-serif" font-size="18" font-weight="800">{{SERIES_NAME}}</text>
+  <text x="300" y="236" text-anchor="middle" fill="#09090B" font-family="monospace" font-size="84" font-weight="900">{{PLATE_NO}}</text>
+  <text x="300" y="294" text-anchor="middle" fill="#52525B" font-family="sans-serif" font-size="18" font-weight="700">{{CLASS_DIVISION}}</text>
+</svg>

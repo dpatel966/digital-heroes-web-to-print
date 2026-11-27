@@ -1,0 +1,11 @@
+# Vercel ignore — files not deployed to Vercel functions
+.env
+.env.*
+!.env.example
+!.env.vercel.example
+node_modules
+supabase/migrations
+supabase/seed.sql
+*.ts
+tsconfig.json
+src/app.ts

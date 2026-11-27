@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" fill="none">
+  <rect width="600" height="400" fill="#18181B"/>
+  <rect x="64" y="64" width="472" height="272" rx="10" fill="#27272A" stroke="#EF4444" stroke-width="3"/>
+  <circle cx="92" cy="92" r="7" fill="#A1A1AA"/>
+  <circle cx="508" cy="92" r="7" fill="#A1A1AA"/>
+  <circle cx="92" cy="308" r="7" fill="#A1A1AA"/>
+  <circle cx="508" cy="308" r="7" fill="#A1A1AA"/>
+  <rect x="112" y="102" width="376" height="46" rx="4" fill="#FACC15"/>
+  <text x="300" y="132" text-anchor="middle" fill="#111827" font-family="sans-serif" font-size="22" font-weight="900">CAUTION • LASER ZONE</text>
+  <text x="300" y="206" text-anchor="middle" fill="#FAFAFA" font-family="sans-serif" font-size="28" font-weight="700">{{SIGN_HEADLINE}}</text>
+  <text x="300" y="252" text-anchor="middle" fill="#D4D4D8" font-family="monospace" font-size="16">{{COMPLIANCE_CODE}} • {{FACILITY_NAME}}</text>
+</svg>

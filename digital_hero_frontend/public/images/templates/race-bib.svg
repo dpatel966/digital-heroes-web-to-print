@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" fill="none">
+  <rect width="600" height="400" fill="#18181B"/>
+  <rect x="52" y="42" width="496" height="316" rx="16" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="2"/>
+  <circle cx="88" cy="78" r="10" fill="#18181B" stroke="#71717A" stroke-width="3"/>
+  <circle cx="512" cy="78" r="10" fill="#18181B" stroke="#71717A" stroke-width="3"/>
+  <circle cx="88" cy="322" r="10" fill="#18181B" stroke="#71717A" stroke-width="3"/>
+  <circle cx="512" cy="322" r="10" fill="#18181B" stroke="#71717A" stroke-width="3"/>
+  <rect x="52" y="102" width="496" height="42" fill="#F97316"/>
+  <text x="300" y="129" text-anchor="middle" fill="#111315" font-family="sans-serif" font-size="20" font-weight="800" letter-spacing="2">{{EVENT_TITLE}}</text>
+  <text x="300" y="248" text-anchor="middle" fill="#09090B" font-family="monospace" font-size="88" font-weight="900">{{BIB_NUMBER}}</text>
+  <text x="300" y="305" text-anchor="middle" fill="#3F3F46" font-family="sans-serif" font-size="22" font-weight="700">{{ATHLETE_NAME}} — {{CATEGORY}}</text>
+</svg>
