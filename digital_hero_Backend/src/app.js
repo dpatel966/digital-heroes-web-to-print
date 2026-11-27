@@ -1,7 +1,7 @@
 import cors from 'cors';
 import express from 'express';
 import helmet from 'helmet';
-import { env } from './config/env.js';
+import { env, validateStartupEnv } from './config/env.js';
 import { expressErrorHandler } from './middleware/error-handler.js';
 import { createRateLimiter } from './middleware/rate-limit.js';
 import { authRoutes } from './modules/auth/auth.routes.js';
@@ -112,3 +112,10 @@ export function buildApp() {
 
   return app;
 }
+
+// Native Vercel Express entrypoint: validate startup env once and export
+// the configured Express application as default without calling app.listen().
+validateStartupEnv();
+const app = buildApp();
+
+export default app;

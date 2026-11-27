@@ -4,6 +4,8 @@
 !.env.example
 !.env.vercel.example
 node_modules
+api
+api/index.js
 supabase/migrations
 supabase/seed.sql
 *.ts
